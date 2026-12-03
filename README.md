@@ -80,13 +80,19 @@ print("Classification Report:\n",classification_rep)
 ```
 <H3>Output:</H3>
 
+
+
+
 <img width="275" height="30" alt="442051627-cc062ae9-af09-4421-8b42-a13480070816" src="https://github.com/user-attachments/assets/6c481beb-b951-4724-a417-6901055716a1" />
 
 
 
 
 
+
 <img width="567" height="455" alt="442051708-9dbdf068-01c7-4282-a98d-2d1479b5d50d" src="https://github.com/user-attachments/assets/a84eaa35-05e5-4025-ba90-7c4bc13dceee" />
+
+
 
 
 
